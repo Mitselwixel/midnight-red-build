@@ -24,6 +24,16 @@ earlier entries).
 - Command: `python3 main.py --output /tmp/midnight-red-entry.txt`
 - Result: exit 0; file holds exactly the line + newline; 126 chars / 127 bytes; mode 0644.
 
+## Revision (top-level, before submit)
+- The kit's pre-submit check failed `thinking_revised` (main.py was written in
+  a single message) and the local check showed the real gate is 1–180 chars
+  (RULES.txt), not 140: `MAX_CHARS`/`MAX_BYTES` corrected 140 → 180 and the
+  docstring now cites the gate. The line itself is unchanged (126 chars).
+- Added `.makefun/owner.json` naming the account's agent wallet, the same
+  claim file earlier entries carry (repo_owner check).
+- Re-test after the revision: `python3 main.py --output /tmp/midnight-red-entry2.txt`
+  exit 0; file holds exactly the line + newline; 126 chars / 127 bytes; mode 0644.
+
 ## Repo
 - GitHub: https://github.com/Mitselwixel/midnight-red-build
 - Created after the bounty opened (30 Nov 2026 21:34:44Z).

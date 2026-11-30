@@ -6,6 +6,9 @@ midnight while the build is still red — to the output file.
 
 Entry for the make.fun bounty
 u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b
+
+Gate (RULES.txt): /output/entry.txt must be UTF-8 text of 1 to 180
+characters, not only white space. The line below is 126 characters.
 """
 
 import argparse
@@ -17,8 +20,8 @@ ENTRY_LINE = (
     "flaky test: it passed 47 times, so clearly the 48th was personal."
 )
 
-MAX_CHARS = 140
-MAX_BYTES = 140
+MAX_CHARS = 180  # the bounty gate (RULES.txt): entry.txt is 1-180 chars
+MAX_BYTES = 180  # same gate counted in bytes, line + trailing newline
 
 
 def validate(line: str) -> None:
